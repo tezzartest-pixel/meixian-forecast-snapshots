@@ -2,10 +2,11 @@
  "months": [
   "2026-09",
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
- "last_run_utc": "2026-11-30T08:49:43Z",
- "last_snapshot_bjt": "2026-11-30 16:49:43",
+ "last_run_utc": "2026-11-30T22:48:49Z",
+ "last_snapshot_bjt": "2026-12-01 06:48:49",
  "results": {
   "nmc_rest": "ok",
   "nmc_page": "ok",
