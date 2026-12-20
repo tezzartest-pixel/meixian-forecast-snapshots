@@ -767,6 +767,30 @@
    "source": "nmc_rest",
    "time_bjt": "2026-12-20 02:39:42",
    "bytes": 11195
+  },
+  {
+   "path": "snapshots/2026/12/20/cma_15d_132834.html.gz",
+   "source": "cma_15d",
+   "time_bjt": "2026-12-20 13:28:34",
+   "bytes": 64868
+  },
+  {
+   "path": "snapshots/2026/12/20/cma_7d_132834.html.gz",
+   "source": "cma_7d",
+   "time_bjt": "2026-12-20 13:28:34",
+   "bytes": 83437
+  },
+  {
+   "path": "snapshots/2026/12/20/nmc_page_132834.html.gz",
+   "source": "nmc_page",
+   "time_bjt": "2026-12-20 13:28:34",
+   "bytes": 75332
+  },
+  {
+   "path": "snapshots/2026/12/20/nmc_rest_132834.json.gz",
+   "source": "nmc_rest",
+   "time_bjt": "2026-12-20 13:28:34",
+   "bytes": 11190
   }
  ]
 }
