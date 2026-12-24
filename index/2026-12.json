@@ -971,6 +971,18 @@
    "source": "nmc_rest",
    "time_bjt": "2026-12-24 14:32:10",
    "bytes": 11434
+  },
+  {
+   "path": "snapshots/2026/12/24/nmc_page_225920.html.gz",
+   "source": "nmc_page",
+   "time_bjt": "2026-12-24 22:59:20",
+   "bytes": 75245
+  },
+  {
+   "path": "snapshots/2026/12/24/nmc_rest_225920.json.gz",
+   "source": "nmc_rest",
+   "time_bjt": "2026-12-24 22:59:20",
+   "bytes": 11431
   }
  ]
 }
