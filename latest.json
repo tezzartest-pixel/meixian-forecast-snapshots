@@ -5,12 +5,12 @@
   "2026-11",
   "2026-12"
  ],
- "last_run_utc": "2026-12-25T14:59:11Z",
- "last_snapshot_bjt": "2026-12-25 22:59:11",
+ "last_run_utc": "2026-12-26T06:24:45Z",
+ "last_snapshot_bjt": "2026-12-26 14:24:45",
  "results": {
   "nmc_rest": "ok",
   "nmc_page": "ok",
   "cma_7d": "error: HTTPError: HTTP Error 403: Forbidden",
-  "cma_15d": "error: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  "cma_15d": "error: HTTPError: HTTP Error 403: Forbidden"
  }
 }
