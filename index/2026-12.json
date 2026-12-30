@@ -1115,6 +1115,18 @@
    "source": "nmc_rest",
    "time_bjt": "2026-12-30 01:27:52",
    "bytes": 10446
+  },
+  {
+   "path": "snapshots/2026/12/30/nmc_page_145747.html.gz",
+   "source": "nmc_page",
+   "time_bjt": "2026-12-30 14:57:47",
+   "bytes": 75315
+  },
+  {
+   "path": "snapshots/2026/12/30/nmc_rest_145747.json.gz",
+   "source": "nmc_rest",
+   "time_bjt": "2026-12-30 14:57:47",
+   "bytes": 10441
   }
  ]
 }
