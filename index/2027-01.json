@@ -1,0 +1,16 @@
+{
+ "files": [
+  {
+   "path": "snapshots/2027/01/01/nmc_page_152606.html.gz",
+   "source": "nmc_page",
+   "time_bjt": "2027-01-01 15:26:06",
+   "bytes": 75217
+  },
+  {
+   "path": "snapshots/2027/01/01/nmc_rest_152606.json.gz",
+   "source": "nmc_rest",
+   "time_bjt": "2027-01-01 15:26:06",
+   "bytes": 10316
+  }
+ ]
+}
